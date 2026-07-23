@@ -45,3 +45,11 @@ Designed a normalized relational database that models the complete workflow of a
 - SQL
 
 ---
+## Author
+
+**David Hubbard**
+
+B.S. Computer Science  
+Jacksonville State University
+
+GitHub: [https://github.com/DHubb23](https://github.com/DHubb23)
