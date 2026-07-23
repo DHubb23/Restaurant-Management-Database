@@ -9,6 +9,7 @@ A relational database system created for a full-service restaurant. The project 
 
 ### Entity Relationship Diagram (ERD)
 
+The normalized database design illustrating the relationships between customers, orders, inventory, products, promotions, and supporting business entities.
 
 ![](images/RestaurantERD.png)
 
